@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/hamnahf"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:3C1B0B&height=220&section=header&text=Hamnah%20Fahad&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=student%20%C2%B7%20super%20awesome&descSize=24&descAlignY=64" width="100%" alt="hamnah, student" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+hire;%3E+meee;%3E+pleaseee" width="100%" alt="hire meee" />
+  <a href="https://github.com/hamnahf"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:3C1B0B&height=220&section=header&text=Hamnah%20Fahad&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=super%20cool%20%C2%B7%20equally%20awesome&descSize=24&descAlignY=64" width="100%" alt="hamnah, student" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+hire meee;%3E+#open to work;%3E+arbeitslos 😔" width="100%" alt="hire meee" />
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@ me = {
       <a href="https://PROJECT_LINK"><img src="https://img.shields.io/badge/try_the_demo-3C1B0B?style=for-the-badge" alt="Try the demo" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🩺 Project Two</h3>
+      <h3>loss-data-pipeline</h3>
       <sub><b>short label</b></sub>
       <p>What it does, in one or two sentences.</p>
       <p><code>Tool</code> <code>Tool</code></p>
@@ -73,7 +73,7 @@ me = {
       <p><code>Tool</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📂 <a href="https://github.com/YOUR_USERNAME/YOUR_REPO">More Work</a></h3>
+      <h3>📂 <a href="https://github.com/hamnahf?tab=repositories">More Work</a></h3>
       <sub><b>everything else</b></sub>
       <p>More projects live here.</p>
     </td>
@@ -92,4 +92,4 @@ me = {
   <a href="mailto:hamnahfahad@gmail.com"><img src="https://img.shields.io/badge/say_hi-3C1B0B?style=for-the-badge" alt="Email me" /></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:3C1B0B,100:0A0A0A&height=90&section=footer&text=your%20sign-off%20line&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="world domination incoming..." /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:3C1B0B,100:0A0A0A&height=90&section=footer&text=winter%20is%20coming...&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="world domination incoming..." /></p>
