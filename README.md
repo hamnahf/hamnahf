@@ -1,18 +1,18 @@
 <p align="center">
-  <a href="https://github.com/hamnahf"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Hamnah%20Fahad&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Student%20%C2%B7%20super%20awesome&descSize=24&descAlignY=64" width="100%" alt="hamnah, student" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+your+first+line.;%3E+your+second+line.;%3E+your+third+line." width="100%" alt="hire meee" />
+  <a href="https://github.com/hamnahf"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:3C1B0B&height=220&section=header&text=Hamnah%20Fahad&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=student%20%C2%B7%20super%20awesome&descSize=24&descAlignY=64" width="100%" alt="hamnah, student" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+hire;%3E+meee;%3E+pleaseee" width="100%" alt="hire meee" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hamnah-fahad-9b3a192a5/"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-A21517?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="mailto:hamnahfahad@gmail.com"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/hamnah-fahad-9b3a192a5/"><img src="https://img.shields.io/badge/LinkedIn-3C1B0B?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-3C1B0B?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:hamnahfahad@gmail.com"><img src="https://img.shields.io/badge/Email-3C1B0B?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
+  <img src="https://img.shields.io/badge/number-what_it_means-7E4925?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
+  <img src="https://img.shields.io/badge/number-what_it_means-7E4925?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
+  <img src="https://img.shields.io/badge/number-what_it_means-7E4925?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
 </p>
 
 ## 🧬 about
@@ -28,15 +28,6 @@ me = {
 }
 ```
 
-<details>
-<summary><b>🌱 how I got here. click for the short version</b></summary>
-<br />
-<table>
-  <tr><td><b></b></td><td></td></tr>
-  <tr><td><b>Technische Hochschule Ingolstadt, Semester 2 (</b></td><td></td></tr>
-  <tr><td><b>Technische Hochschule Ingolstadt, Semester 3 ()</b></td><td>what happened</td></tr>
-</table>
-</details>
 
 ## 💼 experience
 
@@ -51,7 +42,7 @@ me = {
   </tr>
   <tr>
     <td width="36%" valign="top"><b>Semester 3</b><br /><sub>Technische Hochschule Ingolstadt · Oct-Jan 2026/27</sub></td>
-    <td valign="top">Currently studying courses in web technologies, data visualisations, data analytics, neural networks, machine learning etc. </td>
+    <td valign="top">Currently studying courses in web technologies, data visualisations, data analytics, neural networks, machine learning, optimization algorithms and more. </td>
   </tr>
 
 </table>
@@ -65,7 +56,7 @@ me = {
       <sub><b>short label · live demo</b></sub>
       <p>What it does, in one or two sentences.</p>
       <p><code>Tool</code> <code>Tool</code> <code>Tool</code></p>
-      <a href="https://PROJECT_LINK"><img src="https://img.shields.io/badge/try_the_demo-A21517?style=for-the-badge" alt="Try the demo" /></a>
+      <a href="https://PROJECT_LINK"><img src="https://img.shields.io/badge/try_the_demo-3C1B0B?style=for-the-badge" alt="Try the demo" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🩺 Project Two</h3>
@@ -98,7 +89,7 @@ me = {
 <p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
 
 <p align="center">
-  <a href="mailto:hamnahfahad@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
+  <a href="mailto:hamnahfahad@gmail.com"><img src="https://img.shields.io/badge/say_hi-3C1B0B?style=for-the-badge" alt="Email me" /></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=your%20sign-off%20line&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Your sign-off line" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:3C1B0B,100:0A0A0A&height=90&section=footer&text=your%20sign-off%20line&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="world domination incoming..." /></p>
