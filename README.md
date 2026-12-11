@@ -28,7 +28,7 @@ me = {
 ```
 
 
-## 💼 experience
+## 💼 education
 
 <table>
   <tr>
@@ -55,7 +55,6 @@ me = {
       <sub><b>data visualization · live demo</b></sub>
       <p>Interactive dashboard exploring macroeconomic GDP trends and regional comparisons with clean visual summaries.</p>
       <p><code>Python</code> <code>Datawrapper</code> <code>Matplotlib</code></p>
-      <a href="https://DEMO_LINK"><img src="https://img.shields.io/badge/try_the_demo-3C1B0B?style=for-the-badge" alt="Try the demo" /></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hamnahf/loss-data-pipeline">loss-data-pipeline</a></h3>
