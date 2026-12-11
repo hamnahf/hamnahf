@@ -72,7 +72,7 @@ me = {
       <p><code>Python</code> <code>scikit-learn</code> <code>Jupyter</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌍 <a href="https://github.com/hamnahf/REPO_NAME">ROS2 Sensor Simulator</a></h3>
+      <h3>🌍 <a href="https://github.com/hamnahf/ROS2-Sensor-Simulator">ROS2 Sensor Simulator</a></h3>
       <sub><b>simulation &amp; robotics</b></sub>
       <p>Simulation tooling for testing sensor streams and autonomous driving workflows in a modular workspace.</p>
       <p><code>ROS2</code> <code>Python</code></p>
@@ -86,9 +86,17 @@ me = {
       <p><code>Python</code> <code>NumPy</code> <code>Matplotlib</code></p>
     </td>
     <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/hamnahf/java-media-player">Audio File Parser</a></h3>
+      <sub><b>software engineering · testing</b></sub>
+      <p>Object-oriented audio parser featuring custom pathname normalization routines and automated unit test coverage.</p>
+      <p><code>Java</code> <code>JUnit</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>📂 <a href="https://github.com/hamnahf?tab=repositories">More Work</a></h3>
       <sub><b>everything else</b></sub>
-      <p>Java utilities, optimization experiments, and more projects live here.</p>
+      <p>Optimization experiments, coursework, and additional repositories live here.</p>
     </td>
   </tr>
 </table>
