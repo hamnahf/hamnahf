@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/hamnahf"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:3C1B0B&height=220&section=header&text=Hamnah%20Fahad&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=super%20cool%20%C2%B7%20equally%20awesome&descSize=24&descAlignY=64" width="100%" alt="hamnah, student" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+hire+meee.;%3E+open+to+work.;%3E+arbeitslos." width="100%" alt="hire meee" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+hire+meee;%3E+open+to+work...;%3E+arbeitslos" width="100%" alt="hire meee" />
 
 
 
@@ -12,11 +12,7 @@
   <a href="mailto:hamnahfahad@gmail.com"><img src="https://img.shields.io/badge/Email-3C1B0B?style=for-the-badge" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/number-what_it_means-7E4925?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
-  <img src="https://img.shields.io/badge/number-what_it_means-7E4925?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
-  <img src="https://img.shields.io/badge/number-what_it_means-7E4925?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
-</p>
+
 
 ## 🧬 about
 
@@ -55,30 +51,44 @@ me = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>☁️ <a href="https://PROJECT_LINK">Project One</a></h3>
-      <sub><b>short label · live demo</b></sub>
-      <p>What it does, in one or two sentences.</p>
-      <p><code>Tool</code> <code>Tool</code> <code>Tool</code></p>
-      <a href="https://PROJECT_LINK"><img src="https://img.shields.io/badge/try_the_demo-3C1B0B?style=for-the-badge" alt="Try the demo" /></a>
+      <h3>☁️ <a href="https://github.com/hamnahf/gdp-dashboard">GDP Dashboard</a></h3>
+      <sub><b>data visualization · live demo</b></sub>
+      <p>Interactive dashboard exploring macroeconomic GDP trends and regional comparisons with clean visual summaries.</p>
+      <p><code>Python</code> <code>Datawrapper</code> <code>Matplotlib</code></p>
+      <a href="https://DEMO_LINK"><img src="https://img.shields.io/badge/try_the_demo-3C1B0B?style=for-the-badge" alt="Try the demo" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>loss-data-pipeline</h3>
-      <sub><b>short label</b></sub>
-      <p>What it does, in one or two sentences.</p>
-      <p><code>Tool</code> <code>Tool</code></p>
+      <h3><a href="https://github.com/hamnahf/loss-data-pipeline">loss-data-pipeline</a></h3>
+      <sub><b>data pipeline</b></sub>
+      <p>Structured workflow for ingesting, cleaning, and evaluating model loss and error metrics across experiments.</p>
+      <p><code>Python</code> <code>NumPy</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌍 Project Three</h3>
-      <sub><b>short label</b></sub>
-      <p>What it does, in one or two sentences.</p>
-      <p><code>Tool</code></p>
+      <h3>🧠 <a href="https://github.com/hamnahf/aai2-shortcut-learning">aai2-shortcut-learning</a></h3>
+      <sub><b>machine learning · robustness</b></sub>
+      <p>Experiments investigating spurious correlations and shortcut learning behavior in neural network classifiers.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>Jupyter</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 <a href="https://github.com/hamnahf/REPO_NAME">ROS2 Sensor Simulator</a></h3>
+      <sub><b>simulation &amp; robotics</b></sub>
+      <p>Simulation tooling for testing sensor streams and autonomous driving workflows in a modular workspace.</p>
+      <p><code>ROS2</code> <code>Python</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎛️ <a href="https://github.com/hamnahf/REPO_NAME">Fuzzy Logic Controller</a></h3>
+      <sub><b>control systems · modeling</b></sub>
+      <p>Custom rule-based controller implementing bespoke membership functions and Center of Gravity defuzzification.</p>
+      <p><code>Python</code> <code>NumPy</code> <code>Matplotlib</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>📂 <a href="https://github.com/hamnahf?tab=repositories">More Work</a></h3>
       <sub><b>everything else</b></sub>
-      <p>More projects live here.</p>
+      <p>Java utilities, optimization experiments, and more projects live here.</p>
     </td>
   </tr>
 </table>
